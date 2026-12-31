@@ -1,0 +1,17 @@
+.{
+    .name = .reincarnation,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xfe5a18e9d5944bdd,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "src",
+    },
+    .dependencies = .{
+        .bounded = .{
+            .path = "../bounded-zig",
+        },
+    },
+}
